@@ -67,63 +67,103 @@
 
 <main>
   <div class="effective">
-    <strong>Effective Date:</strong> July 2026
+    <strong>Effective Date:</strong> 31 December 2026
   </div>
 
   <p>
     Operix SiteOps is an enterprise construction workforce and site operations
     management application developed by MARCO to support construction project
     execution, workforce management, QR attendance, and daily site operations.
+    It is used only by MARCO employees who have been given a login.
   </p>
 
   <p>
-    This Privacy Policy explains how information is collected, used, and
-    protected when using the Operix SiteOps mobile application.
+    This Privacy Policy explains what information the Operix SiteOps mobile
+    application collects, why, how long it is kept, and how you can ask for
+    your data.
   </p>
 
   <h3>Information We Collect</h3>
 
   <p><strong>Employee Information</strong></p>
   <ul>
-    <li>Employee ID</li>
+    <li>Employee number</li>
     <li>Employee name</li>
-    <li>Assigned responsibilities</li>
-    <li>Project assignments</li>
+    <li>Job title, role and category</li>
+    <li>Projects, team and supervisor</li>
   </ul>
 
-  <p>
-    This information is used only to authenticate authorized users and provide
-    access to approved project functions.
-  </p>
-
-  <p><strong>Authentication Information</strong></p>
+  <p><strong>Sign-in Information</strong></p>
   <ul>
-    <li>Employee ID</li>
+    <li>Employee number</li>
     <li>Password</li>
   </ul>
 
   <p>
-    Passwords are transmitted through encrypted HTTPS connections and are not
-    displayed or shared with other users.
+    Passwords are sent only over encrypted HTTPS connections. They are stored
+    only in a protected (hashed) form and are never shown to other users.
   </p>
+
+  <p><strong>Scans and Work Days</strong></p>
+  <p>
+    Each time a QR code is scanned, and when a worker ends the day, the
+    application records:
+  </p>
+  <ul>
+    <li>the date and time of the scan, and the phone's own clock time, to check that the time was not changed</li>
+    <li>the task, project and supervisor of the scan</li>
+    <li>the phone's location at that moment (see below)</li>
+  </ul>
+
+  <p><strong>Location</strong></p>
+  <ul>
+    <li>
+      The application reads the phone's location <strong>only at the moment of
+      a scan</strong> (and when a worker ends the day), to check that the
+      worker is at the project site.
+    </li>
+    <li>
+      It stores that position, its accuracy, its distance from the site, and
+      whether the phone reported a simulated (fake) location.
+    </li>
+    <li>
+      The application does <strong>not</strong> track the phone between scans
+      and does not read the location in the background.
+    </li>
+    <li>
+      On a project where the site check is switched on, a scan without a
+      location is refused.
+    </li>
+  </ul>
+
+  <p><strong>Notifications</strong></p>
+  <ul>
+    <li>
+      The application sends push notifications, for example location alerts
+      to the site engineer and the steps of a monthly overtime approval.
+    </li>
+    <li>
+      Notifications are delivered through Google Firebase Cloud Messaging. For
+      this the application stores the phone's push token, a code given by
+      Firebase that identifies the app on the phone.
+    </li>
+    <li>
+      The token is deleted when you sign out, and when Firebase reports that
+      the app is no longer on the phone.
+    </li>
+  </ul>
 
   <p><strong>Camera Access</strong></p>
   <p>
-    The application uses camera permission only for QR code scanning related to
-    workforce attendance, task assignment, and construction site operational
-    workflows.
-  </p>
-
-  <p>
-    The application does not capture or store photographs or videos.
+    The application uses the camera only to scan QR codes. It does not capture
+    or store photographs or videos.
   </p>
 
   <h3>Information We Do Not Collect</h3>
 
-  <p>The current version of Operix SiteOps does not collect:</p>
+  <p>Operix SiteOps does not collect:</p>
   <ul>
-    <li>GPS location</li>
-    <li>Background location</li>
+    <li>Location between scans or in the background</li>
     <li>Personal photos</li>
     <li>Personal files</li>
     <li>Contacts</li>
@@ -136,46 +176,63 @@
 
   <h3>How Information Is Used</h3>
 
-  <p>Information is used only for legitimate business purposes, including:</p>
+  <p>The information is used only by MARCO, for:</p>
   <ul>
-    <li>Workforce authentication</li>
-    <li>Attendance management</li>
-    <li>QR verification</li>
-    <li>Task assignment</li>
-    <li>Project management</li>
-    <li>Daily construction operations</li>
-    <li>Security and audit logging</li>
+    <li>Attendance and working hours</li>
+    <li>Labour cost and overtime</li>
+    <li>Project work: tasks, teams and daily site operations</li>
+    <li>Checking that a scan was made at the site</li>
+    <li>Sign-in, security and audit records</li>
   </ul>
 
   <h3>Data Storage</h3>
 
   <p>
-    Operational data is securely stored within MARCO's enterprise systems.
-    Communication between the mobile application and backend services is
-    encrypted using HTTPS.
+    The data is stored in MARCO's own database, run for MARCO by cloud hosting
+    services. The database is hosted in the European Union (Frankfurt).
+    All communication between the application and the server is encrypted
+    using HTTPS.
   </p>
 
   <h3>Data Sharing</h3>
 
   <p>
-    MARCO does not sell personal information. Information is only shared with
-    authorized personnel within the organization for operational and
-    administrative purposes.
+    MARCO does not sell personal information and does not share it with
+    anyone, except:
   </p>
+  <ul>
+    <li>authorized MARCO personnel who need it for their work (for example the supervisor, site engineer, project manager, timekeeper and payroll);</li>
+    <li>the hosting services that run the application's server, database and website, and Google Firebase for notifications. They process the data only to run the service for MARCO.</li>
+  </ul>
+
+  <h3>How Long Data Is Kept</h3>
+
+  <ul>
+    <li>
+      Employee details, scans, work days, attendance, overtime and cost
+      records are kept while the person works at MARCO, and up to 5 years
+      after, as required for payroll and legal records.
+    </li>
+    <li>The push token is kept only until sign-out, or until Firebase reports that the app is no longer on the phone.</li>
+    <li>An employee who leaves is made inactive and can no longer sign in.</li>
+  </ul>
 
   <h3>Data Security</h3>
 
   <p>
     MARCO applies administrative and technical measures designed to protect
     information against unauthorized access, disclosure, alteration, or
-    destruction.
+    destruction. Access inside the application depends on the user's role and
+    projects, and important actions are recorded in an audit log.
   </p>
 
-  <h3>User Rights</h3>
+  <h3>Your Rights: Access and Deletion</h3>
 
   <p>
-    Authorized users may contact their system administrator regarding account
-    information, access requests, correction requests, or account deactivation.
+    You can ask to see the data the application holds about you, to correct
+    it, or to delete it. Send your request, with your employee number, to the
+    contact below. Records that MARCO must keep by
+    law, for example for payroll, are kept for the period above.
   </p>
 
   <h3>Children's Privacy</h3>
@@ -185,26 +242,20 @@
     users only. It is not directed toward children under 18 years of age.
   </p>
 
-  <h3>Future Location-Based Features</h3>
-
-  <p>
-    Future versions of Operix SiteOps may include location-based features such
-    as geofencing. If location features are introduced, this Privacy Policy and
-    the Google Play Data Safety declaration will be updated before release.
-  </p>
-
   <h3>Changes to This Policy</h3>
 
   <p>
-    This Privacy Policy may be updated when new features are introduced or legal
-    requirements change. The latest version will always be available on this
-    page.
+    This Privacy Policy is updated when new features are introduced or legal
+    requirements change. The latest version is always available on this page,
+    with its effective date at the top.
   </p>
 
   <h3>Contact</h3>
 
   <p>
     MARCO IT Department<br />
+    Email for privacy questions and data requests:
+    <a href="mailto:fusion.admin@mrtc.com.sa">fusion.admin@mrtc.com.sa</a><br />
     Website: <a href="https://www.mrtc.com.sa">https://www.mrtc.com.sa</a>
   </p>
 
